@@ -39,8 +39,8 @@ components:
 
       - name: alpine-image
         type: ociImage
-        version: "3.24"
+        version: "3.25"
         relation: external
         access:
           type: ociArtifact
-          imageReference: docker.io/library/alpine:3.24
+          imageReference: docker.io/library/alpine:3.25
